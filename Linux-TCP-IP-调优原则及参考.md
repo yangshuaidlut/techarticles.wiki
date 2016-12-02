@@ -1,10 +1,10 @@
 ##根据系统特点估算TCP发送接收窗口大小，并进行调整
->TCP 的性能取决于几个方面的因素。  
+TCP 的性能取决于几个方面的因素。  
 
 >1. 链接带宽（link bandwidth）（报文在网络上传输的速率）  
 >2. 往返时间（round-trip time） 或 RTT（发送报文与接收到另一端的响应之间的延时）  
->当只关心带宽和RTT因素的时候，算出BDP（ Bandwidth Delay Product）：  
->    BDP = link_bandwidth * RTT  
+当只关心带宽和RTT因素的时候，算出BDP（ Bandwidth Delay Product）：  
+    BDP = link_bandwidth * RTT  
 
 窗口应该设置为BDP两倍以上。
 
